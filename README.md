@@ -74,6 +74,7 @@ A curated collection of research papers on LLM-based agents and agent training m
 | [Augmenting Language Models with Long-Term Memory](https://arxiv.org/abs/2306.07174) | NeurIPS 2023 | 2023-06 | [GitHub](https://github.com/Victorwz/LongMem) |![](https://img.shields.io/github/stars/Victorwz/LongMem?style=social) |
 | [MemoryBank: Enhancing Large Language Models with Long-Term Memory](https://arxiv.org/abs/2305.10250) | AAAI 2024 | 2023-05 | [GitHub](https://github.com/zhongwanjun/MemoryBank-SiliconFriend?tab=readme-ov-file) |![](https://img.shields.io/github/stars/zhongwanjun/MemoryBank-SiliconFriend?style=social) |
 | [Towards mental time travel: a hierarchical memory for reinforcement learning agents](https://arxiv.org/abs/2105.14039) | NeurIPS 2021 | 2021-05 | - | - |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - | - |
 
 ---
 
